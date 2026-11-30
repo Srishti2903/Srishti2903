@@ -19,7 +19,7 @@ i want to work in teams where **data, technology & business overlap**, using tha
 - writing *love letters to my intrusive thoughts*, *curated lists of my hyperfixations*, *a mirror into my relationships*, and *tech made simple* on [**substack**](https://srishtigangolly.substack.com/)
 - practicing the art of saying things out loud, with purpose, structure and confidence, at **toastmasters** 🎤
 
-*and.... grinding through leetcode sql 50, writing a [**product series**](https://srishtigangolly.substack.com/s/renovation) on substack, and building **cafe-hopped** 🐰!*
+*and.... grinding through leetcode, writing a [**product series**](https://srishtigangolly.substack.com/s/renovation) on substack, and building **cafe-hopped** 🐰!*
 
 ---
 
