@@ -27,7 +27,7 @@ i want to work in teams where **data, technology & business overlap**, using tha
 
 | project | what it is | built with |
 |---|---|---|
-| [**portfolio**](https://srishtigangolly.com/) | my portfolio is a ***retro pixel desktop*** you can wander through:<br>• the homepage is full of icons you can open <sub>*(and drag around!)*</sub><br>• every page is a *tiny window* to get to know me, my work, my projects & my thoughts<br>• there's a **mailbox** where you can write me a letter or send a bouquet ✉︎ ♡ | `HTML` · `CSS` · `JavaScript` · `Figma` · `Claude Code` |
+| [**portfolio**](https://srishtigangolly.com/) | my portfolio is a ***retro pixel desktop*** you can wander through:<br>• the homepage is full of icons you can open <sub>*(and drag around!)*</sub><br>• every page is a *tiny window* to get to know me, my work, my projects & my thoughts<br>• there's a **mailbox** where you can write me a letter or send a bouquet ♡ | `HTML` · `CSS` · `JavaScript` · `Figma` · `Claude Code` |
 
 ---
 
@@ -44,5 +44,5 @@ i want to work in teams where **data, technology & business overlap**, using tha
 <br>
 
 <p align="center">
-  <i>your potential future employee.</i> ✿
+  <i>your potential future employee</i> ✿
 </p>
