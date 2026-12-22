@@ -15,7 +15,7 @@ across two internships, one at a startup (**vosyn**) and one at a fintech compan
 i want to work in teams where **data, technology & business overlap**, using that mix to drive *smarter decisions and better products*.
 
 ***currently***
-- open to **new grad & co-op roles** in **analytics**, **product management**, & **martech roles**
+- open to **new grad & co-op roles** in **analytics**, **product management**, & **martech**
 - writing *love letters to my intrusive thoughts*, *curated lists of my hyperfixations*, *a mirror into my relationships*, and *tech made simple* on [**substack**](https://srishtigangolly.substack.com/)
 - practicing the art of saying things out loud, with purpose, structure and confidence, at **toastmasters** 🎤
 
