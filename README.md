@@ -21,9 +21,9 @@ now i'm looking to join teams where **data, technology & business overlap**, and
 - writing a [product series](https://srishtigangolly.substack.com/s/renovation) & building cafe-hopped 🐰
 - working my way through sql & python questions on leetcode
 - practicing the art of saying things out loud, with purpose, structure & confidence, at toastmasters 🎤
+---
 
 ## ✿ featured projects
-
 | project | what it is | built with |
 |---|---|---|
 | [**portfolio**](https://srishtigangolly.com/) | my portfolio is a ***retro pixel desktop*** you can wander through:<br>• the homepage is full of icons you can open <sub>*(and drag around!)*</sub><br>• every page is a *tiny window* to get to know me, my work, my projects & my thoughts<br>• there's a **mailbox** where you can write me a letter or send a bouquet ♡ | `HTML` · `CSS` · `JavaScript` · `Figma` · `Claude Code` |
