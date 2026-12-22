@@ -21,7 +21,6 @@ now i'm looking to join teams where **data, technology & business overlap**, and
 - writing a [product series](https://srishtigangolly.substack.com/s/renovation) & building cafe-hopped 🐰
 - working my way through sql & python questions on leetcode
 - practicing the art of saying things out loud, with purpose, structure & confidence, at toastmasters 🎤
----
 
 ## ✿ featured projects
 
