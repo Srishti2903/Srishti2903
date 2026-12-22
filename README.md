@@ -39,11 +39,11 @@ now i'm looking to join teams where **data, technology & business overlap**, and
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/srishti-gangolly/"><img src="https://img.shields.io/badge/linkedin-e88fb4?style=flat-square" height="28" alt="linkedin"></a>
+  <a href="https://www.linkedin.com/in/srishti-gangolly/"><img src="https://img.shields.io/badge/linkedin-8c3a5e?style=flat-square" height="28" alt="linkedin"></a>
   &nbsp;
-  <a href="https://srishtigangolly.substack.com/"><img src="https://img.shields.io/badge/substack-e88fb4?style=flat-square" height="28" alt="substack"></a>
+  <a href="https://srishtigangolly.substack.com/"><img src="https://img.shields.io/badge/substack-8c3a5e?style=flat-square" height="28" alt="substack"></a>
   &nbsp;
-  <a href="https://srishtigangolly.com/"><img src="https://img.shields.io/badge/portfolio-e88fb4?style=flat-square" height="28" alt="portfolio"></a>
+  <a href="https://srishtigangolly.com/"><img src="https://img.shields.io/badge/portfolio-8c3a5e?style=flat-square" height="28" alt="portfolio"></a>
 </p>
 
 <p align="center">
