@@ -6,7 +6,7 @@
 
 ---
 
-## ✿ about me
+## about me
 
 i'm a seniorᵕ̈ at the **university of toronto** studying **applied math**, with minors in *geospatial data science* & *statistics*.
 
@@ -14,7 +14,7 @@ across two internships, one at a startup (**vosyn**) and one at a fintech compan
 
 now i'm looking to join teams where **data, technology & business overlap**, and use that mix to drive *smarter decisions and better products*.
 
-### currently
+### 🚀 currently
 
 - open to new grad & co-op roles in analytics, product management & martech
 - writing love letters to my intrusive thoughts, curated lists of my hyperfixations, reflections on my relationships, and tech made simple on [substack](https://srishtigangolly.substack.com/)
