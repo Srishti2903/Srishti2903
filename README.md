@@ -39,7 +39,6 @@ now i'm looking to join teams where **data, technology & business overlap**, and
   <a href="https://srishtigangolly.substack.com/"><b>substack</b></a> &nbsp;·&nbsp;
   <a href="https://srishtigangolly.com/"><b>portfolio</b></a>
 </p>
-<br>
 
 <p align="center">
   <i>your potential future employee</i> ✿
