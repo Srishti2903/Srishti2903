@@ -15,11 +15,11 @@ across two internships, one at a startup (**vosyn**) and one at a fintech compan
 i want to work in teams where **data, technology & business overlap**, using that mix to drive *smarter decisions and better products*.
 
 ***currently***
-- open to **new grad & co-op roles** in **data/business analytics**, **product management**, **tech consulting** & **martech**
+- open to **new grad & co-op roles** in **analytics**, **product management**, **tech consulting** & **martech**
 - writing *love letters to my intrusive thoughts*, *curated lists of my hyperfixations*, *a mirror into my relationships*, and *tech made simple* on [**substack**](https://srishtigangolly.substack.com/)
 - practicing the art of saying things out loud, with purpose, structure and confidence, at **toastmasters** 🎤
 
-*and.... grinding through leetcode, writing a [**product series**](https://srishtigangolly.substack.com/s/renovation) on substack, and building **cafe-hopped** 🐰!*
+*and.... working my way through SQL & Python questions on LeetCode, writing a [**product series**](https://srishtigangolly.substack.com/s/renovation) on substack, and building **cafe-hopped** 🐰!*
 
 ---
 
@@ -28,7 +28,6 @@ i want to work in teams where **data, technology & business overlap**, using tha
 | project | what it is | built with |
 |---|---|---|
 | [**portfolio**](https://srishtigangolly.com/) | my portfolio is a ***retro pixel desktop*** you can wander through:<br>• the homepage is full of icons you can open <sub>*(and drag around!)*</sub><br>• every page is a *tiny window* to get to know me, my work, my projects & my thoughts<br>• there's a **mailbox** where you can write me a letter or send a bouquet ✉︎ ♡ | `HTML` · `CSS` · `JavaScript` · `Figma` · `Claude Code` |
-| [**Ready, Set, Market**](https://srishtigangolly.com/rsm.html) <br><sub>*case competition · fall 2025*</sub> | a *personalized digital experience* that recommends unique skincare routines based on user preferences, with **digestible, consumer-friendly ingredient info** built in | `Audience Segmentation` · `Figma` · `Claude Code` |
 
 ---
 
