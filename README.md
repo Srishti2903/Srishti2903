@@ -17,11 +17,10 @@ now i'm looking to join teams where **data, technology & business overlap**, and
 ### currently
 
 - open to new grad & co-op roles in analytics, product management & martech
-- writing love letters to my intrusive thoughts, curated lists of my hyperfixations, reflections on my relationships, and tech made simple on [substack](https://srishtigangolly.substack.com/), plus a [product series](https://srishtigangolly.substack.com/s/renovation)
-- building cafe-hopped 🐰
+- writing love letters to my intrusive thoughts, curated lists of my hyperfixations, reflections on my relationships, and tech made simple on [substack](https://srishtigangolly.substack.com/)
+- writing a [product series](https://srishtigangolly.substack.com/s/renovation) & building cafe-hopped 🐰
 - working my way through sql & python questions on leetcode
 - practicing the art of saying things out loud, with purpose, structure & confidence, at toastmasters 🎤
-
 ---
 
 ## ✿ featured projects
