@@ -6,7 +6,7 @@
 
 ---
 
-## about me
+## ABOUT ME
 
 i'm a seniorᵕ̈ at the **university of toronto** studying **applied math**, with minors in *geospatial data science* & *statistics*.
 
