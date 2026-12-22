@@ -1,32 +1,36 @@
 <h2 align="center">˚₊‧ hi, i'm srishti ‧₊˚</h2>
 
 <p align="center">
-  📍 toronto &nbsp;·&nbsp; <i>numbers girl with a creative twist ۶ৎ </i>
+  📍 toronto &nbsp;·&nbsp; <i>numbers girl with a creative twist ۶ৎ</i>
 </p>
 
 ---
 
-## ABOUT ME
+## ✿ about me
 
-I'm a seniorᵕ̈ at the **university of toronto** studying **applied math**, with minors in *geospatial data science* & *statistics*.
+i'm a seniorᵕ̈ at the **university of toronto** studying **applied math**, with minors in *geospatial data science* & *statistics*.
 
 across two internships, one at a startup (**vosyn**) and one at a fintech company (**intuit**), i worked where *numbers met marketing* and saw how the same data-driven mindset plays out differently depending on the room you're in.
 
 now i'm looking to join teams where **data, technology & business overlap**, and use that mix to drive *smarter decisions and better products*.
 
-### 🚀 currently
+---
 
-- open to new grad & co-op roles in analytics, product management & martech
+## ✿ currently
+
+- open to **new grad & co-op roles** in analytics, product management & martech
 - writing love letters to my intrusive thoughts, curated lists of my hyperfixations, reflections on my relationships, and tech made simple on [substack](https://srishtigangolly.substack.com/)
-- writing a [product series](https://srishtigangolly.substack.com/s/renovation) & building cafe-hopped 🐰
-- working my way through sql & python questions on leetcode
-- practicing the art of saying things out loud, with purpose, structure & confidence, at toastmasters 🎤
+- writing a [product series](https://srishtigangolly.substack.com/s/renovation) & building **cafe-hopped** 🐰
+- working my way through **sql** & **python** questions on leetcode
+- practicing the art of saying things out loud, with purpose, structure & confidence, at **toastmasters** 🎤
+
 ---
 
 ## ✿ featured projects
+
 | project | what it is | built with |
-|--|--|--|
-| [**portfolio**](https://srishtigangolly.com/) | my portfolio is a ***retro pixel desktop*** you can wander through:<br>• the homepage is full of icons you can open <sub>*(and drag around!)*</sub><br>• every page is a *tiny window* to get to know me, my work, my projects & my thoughts<br>• there's a **mailbox** where you can write me a letter or send a bouquet ♡ | `HTML` · `CSS` · `JavaScript` · `Figma` · `Claude Code` |
+|:--|:--|:--|
+| [**portfolio**](https://srishtigangolly.com/) | my portfolio is a ***retro pixel desktop*** you can wander through:<br>• the homepage is full of icons you can open *(and drag around!)*<br>• every page is a *tiny window* to get to know me, my work, my projects & my thoughts<br>• there's a **mailbox** where you can write me a letter or send a bouquet ♡ | `HTML` · `CSS` · `JavaScript` · `Figma` · `Claude Code` |
 
 ---
 
