@@ -32,17 +32,22 @@ now i'm looking to join teams where **data, technology & business overlap**, and
 | [**portfolio**](https://srishtigangolly.com/) | my portfolio is a ***retro pixel desktop*** you can wander through:<br>• the homepage is full of icons you can open *(and drag around!)*<br>• every page is a *tiny window* to get to know me, my work, my projects & my thoughts<br>• there's a **mailbox** where you can write me a letter or send a bouquet ♡ | `HTML` · `CSS` · `JavaScript` · `Figma` · `Claude Code` |
 
 ---
+<h3 align="center">˚₊‧ let's talk! ‧₊˚</h3>
 
 <p align="center">
-  <sub><i>if you think we'd make a good team, you're probably right. let's talk! :)</i></sub>
+  <i>if you think we'd make a good team, you're probably right :)</i>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/srishti-gangolly/"><b>linkedin</b></a> &nbsp;·&nbsp;
-  <a href="https://srishtigangolly.substack.com/"><b>substack</b></a> &nbsp;·&nbsp;
-  <a href="https://srishtigangolly.com/"><b>portfolio</b></a>
+  <a href="https://www.linkedin.com/in/srishti-gangolly/"><img src="https://img.shields.io/badge/linkedin-e88fb4?style=flat-square" height="28" alt="linkedin"></a>
+  &nbsp;
+  <a href="https://srishtigangolly.substack.com/"><img src="https://img.shields.io/badge/substack-e88fb4?style=flat-square" height="28" alt="substack"></a>
+  &nbsp;
+  <a href="https://srishtigangolly.com/"><img src="https://img.shields.io/badge/portfolio-e88fb4?style=flat-square" height="28" alt="portfolio"></a>
 </p>
 
 <p align="center">
-  <i>your potential future employee</i> ✿
+  <sub>yours truly,</sub><br>
+  <b>srishti</b> ✿<br>
+  <sub><i>(your potential future employee)</i></sub>
 </p>
