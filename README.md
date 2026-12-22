@@ -12,14 +12,15 @@ i'm a seniorᵕ̈ at the **university of toronto** studying **applied math**, wi
 
 across two internships, one at a startup (**vosyn**) and one at a fintech company (**intuit**), i worked where *numbers met marketing* and saw how the same data-driven mindset plays out differently depending on the room you're in.
 
-i want to work in teams where **data, technology & business overlap**, using that mix to drive *smarter decisions and better products*.
+now i'm looking to join teams where **data, technology & business overlap**, and use that mix to drive *smarter decisions and better products*.
 
-***currently***
-- open to **new grad & co-op roles** in **analytics**, **product management**, & **martech**
-- writing *love letters to my intrusive thoughts*, *curated lists of my hyperfixations*, *a mirror into my relationships*, and *tech made simple* on [**substack**](https://srishtigangolly.substack.com/)
-- practicing the art of saying things out loud, with purpose, structure and confidence, at **toastmasters** 🎤
+### currently
 
-*and.... working my way through sql & python questions on leetCode, writing a [**product series**](https://srishtigangolly.substack.com/s/renovation) on substack, and building **cafe-hopped** 🐰!*
+- open to new grad & co-op roles in analytics, product management & martech
+- writing love letters to my intrusive thoughts, curated lists of my hyperfixations, reflections on my relationships, and tech made simple on [substack](https://srishtigangolly.substack.com/), plus a [product series](https://srishtigangolly.substack.com/s/renovation)
+- building cafe-hopped 🐰
+- working my way through sql & python questions on leetcode
+- practicing the art of saying things out loud, with purpose, structure & confidence, at toastmasters 🎤
 
 ---
 
